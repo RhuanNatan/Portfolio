@@ -3,7 +3,7 @@
 import { useScroll, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
-const FRAME_COUNT = 75;
+const FRAME_COUNT = 120;
 
 export default function ScrollyCanvas() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -31,7 +31,7 @@ export default function ScrollyCanvas() {
 
       for (let i = 0; i < FRAME_COUNT; i++) {
         const img = new Image();
-        const frameNumber = i.toString().padStart(2, "0");
+        const frameNumber = i.toString().padStart(3, "0");
         img.src = `/sequence/frame_${frameNumber}_delay-0.066s.webp`;
 
         img.onload = () => {

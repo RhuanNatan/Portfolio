@@ -30,15 +30,15 @@ export default function Overlay() {
       */}
       <div className="sticky top-0 h-screen w-full flex items-center justify-center overflow-hidden">
         
-        {/* Section 1 */}
+        {/* Section 1: Relocated to avoid covering face and improved for mobile */}
         <motion.div
           style={{ opacity: opacity1, y: y1 }}
-          className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center"
+          className="absolute inset-0 flex flex-col items-start justify-end p-8 pb-32 md:p-24 md:pb-32 text-left"
         >
-          <h1 className="text-5xl md:text-7xl font-bold tracking-tighter text-white">
+          <h1 className="text-4xl md:text-7xl font-bold tracking-tighter text-white">
             Rhuan Natan
           </h1>
-          <p className="mt-4 text-xl md:text-2xl text-gray-400 font-light">
+          <p className="mt-2 text-lg md:text-2xl text-gray-400 font-light">
             Creative Developer.
           </p>
         </motion.div>
@@ -48,7 +48,7 @@ export default function Overlay() {
           style={{ opacity: opacity2, y: y2 }}
           className="absolute inset-0 flex flex-col items-start justify-center p-8 md:p-24 text-left"
         >
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tight text-white max-w-2xl">
+          <h2 className="text-3xl md:text-6xl font-bold tracking-tight text-white max-w-2xl">
             I build digital <span className="text-gray-400">experiences</span>.
           </h2>
         </motion.div>
@@ -58,7 +58,7 @@ export default function Overlay() {
           style={{ opacity: opacity3, y: y3 }}
           className="absolute inset-0 flex flex-col items-end justify-center p-8 md:p-24 text-right"
         >
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tight text-white max-w-2xl">
+          <h2 className="text-3xl md:text-6xl font-bold tracking-tight text-white max-w-2xl">
             Bridging <span className="text-gray-400">design</span> and <span className="text-gray-400">engineering</span>.
           </h2>
         </motion.div>
